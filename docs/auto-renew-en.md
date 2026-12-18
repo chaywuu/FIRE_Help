@@ -20,7 +20,7 @@ To unsubscribe from auto-renewal: open the App Store app on your iPhone → tap 
 
 ## About Refunds
 
-Because the FIRE membership service is a digital product purchased through the App Store, the fee you pay is not an advance payment, deposit, or down payment, but the price of the digital product itself. **Except as otherwise provided by laws and regulations, membership is non-refundable once activated**; for special circumstances, please apply to Apple through official Apple channels.
+Because the FIRE membership service is a digital product purchased through the App Store, the fee you pay is not an advance payment, deposit, or down payment, but the price of the digital product itself. **Except as otherwise provided by laws and regulations, we cannot issue refunds directly**; for special circumstances, please apply through official Apple channels (App Store account settings or reportaproblem.apple.com), and whether a refund is granted is decided by Apple under its refund policy.
 
 ## Service Adjustments
 

@@ -1,6 +1,6 @@
 # 🔐 Privacy Policy
 
-Effective date: December 28, 2025
+Effective date: December 18, 2026
 
 This policy applies only to the FIRE product and its related services.
 
@@ -21,7 +21,9 @@ This Privacy Policy helps you understand:
 1. What information we collect, and how we collect and use your personal information;
 2. How we store data;
 3. Personal information we may share, transfer, or disclose;
-4. How we retain, store, and protect the security of your personal information.
+4. How we retain, store, and protect the security of your personal information;
+5. How you can manage your personal information;
+6. Updates to this Privacy Policy.
 
 ## 1. What Information We Collect and How We Collect and Use Your Personal Information
 
@@ -49,7 +51,7 @@ FIRE's bookkeeping features work fully offline. When you use features that requi
 
 ### 1.6 Device Permissions
 
-FIRE may need you to enable specific access permissions on your device (for example, the photo library, for adding bill images) to implement the features those permissions relate to. When you need to turn a feature off, you can manage it in iOS Settings. Please note that enabling any permission means you authorize us to use it to provide the corresponding service; turning it off means you revoke that authorization, and we will no longer provide the corresponding features based on that permission. Turning off a permission does not affect data already saved.
+When adding bill or asset images, FIRE uses the iOS system photo picker (PHPicker), which requires no photo-library permission; we cannot access your photo library, and only content you actively pick in the picker is read into the App. Apart from photo picking, FIRE requests no other system permissions such as camera, location, or microphone.
 
 ### 1.7 Notice on Sensitive Personal Information
 
@@ -106,3 +108,9 @@ You can export your data to a file and keep it yourself using FIRE's export feat
 ### Changing the Scope of Authorization
 
 You can enable or disable iCloud sync in the App at any time. With sync off, FIRE runs purely locally and no data is transmitted through iCloud.
+
+## 6. Updates to This Privacy Policy
+
+We may update this Privacy Policy from time to time. Updated versions will be published on this help site with the effective date noted; for material changes, we will prominently notify you within the App. If you continue to use FIRE after a policy update, you are deemed to have accepted the updated policy. No update to this policy will ever change the ownership of your data: your data always remains on your own device and in your iCloud, and belongs to you.
+
+If you have any questions, comments, or suggestions about this policy, please contact us via the methods in ["Contact Us"](/contact).
